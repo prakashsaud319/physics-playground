@@ -27,4 +27,4 @@ Physics clicks when you can *touch* it — change one slider and see the range d
 ## Author
 
 **Prakash Saud** — B.Arch. student, Far Western University, Mahendranagar, Nepal; Physics & Mathematics tutor (Classes 11–12) at The Achievers Institute of Learning, Mahendranagar.
-Portfolio: https://prakash-saud-portfolio.vercel.app/
+Portfolio: https://www.saudprakash.com.np/
